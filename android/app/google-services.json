@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "596143332258",
+    "project_id": "floodprediction-8217a",
+    "storage_bucket": "floodprediction-8217a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:596143332258:android:aaa6777266c1d1e2beb0fb",
+        "android_client_info": {
+          "package_name": "com.example.flood_prediction"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDDXFn0vEKwf_4_ju40RMck5yHgGcnkZTA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:596143332258:android:c3639c790908aba9beb0fb",
+        "android_client_info": {
+          "package_name": "com.example.myfyp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDDXFn0vEKwf_4_ju40RMck5yHgGcnkZTA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:596143332258:android:2fccd6f1f096e5dbbeb0fb",
+        "android_client_info": {
+          "package_name": "com.flood.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDDXFn0vEKwf_4_ju40RMck5yHgGcnkZTA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
